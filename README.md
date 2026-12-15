@@ -1,59 +1,91 @@
-<h1 align="center">Juan Inca Acuña</h1><h3 align="center">Computer Science @ UTEC</h3><p align="center">
-  Software Engineering · Database Systems · Full-Stack Development · AWS Cloud
-</p><p align="center">Lima, Peru · Open to internship opportunities</p><p align="center">
-  <a href="https://www.linkedin.com/in/juan-rodolfo-inca-acu%C3%B1a-634376356"><img src="https://img.shields.io/badge/LinkedIn-Juan_Inca-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:juan.inca@utec.edu.pe"><img src="https://img.shields.io/badge/Email-Contact-334155?style=flat-square&logo=maildotru&logoColor=white" alt="Email"></a>
-</p>About Me
-I'm a Computer Science student at Universidad de Ingeniería y Tecnología (UTEC), focused on software engineering, database systems and AWS cloud architecture.
+# Juan Rodolfo Inca Acuña
 
-I build applications that connect business logic, data management, backend services and user interfaces. My projects range from operational desktop software and relational database optimization to serverless platforms and database engines. I value maintainability, data integrity, performance and reproducible development environments.
-Selected Projects
-Cloud Learning AWS — Cloud Architecture & Full-Stack Engineering
-Multi-tenant course enrollment platform with student, instructor and administrator portals. Its architecture defines five REST APIs, 32 Lambda functions (29 HTTP handlers and three event consumers), six DynamoDB tables and seven CloudFormation stacks.
-- EC2 web instances across two availability zones behind an Application Load Balancer; infrastructure as code with Serverless Framework and CloudFormation.
-- Transactional enrollments, composite keys, global secondary indexes and event-driven synchronization with Elasticsearch and S3.
-- React/TypeScript frontend, Python and Node.js services, Docker-based local environment and automated CI checks.
-Architecture · Data model · CI run
-ParkingPro — Applied Software Engineering
-Desktop application for parking operations, including vehicle sessions, billing, tickets and income reports. Layered Python architecture separates domain rules, use cases, SQLite persistence and the CustomTkinter interface. Atomic transactions, unique indexes and concurrency tests protect session integrity; automated Excel reports support operational review.
+**Computer Science @ UTEC**  
+Software Engineering · Database Systems · AWS Cloud Architecture
 
-Architecture and tests
-Streaming SQL Lab — Relational Databases & SQL Performance
-Collaborative academic project featuring a 19-table PostgreSQL relational model, referential integrity, complex SQL queries, views and PL/pgSQL triggers. Evaluated B-tree and hash indexes with EXPLAIN ANALYZE on datasets of up to one million synthetic records. At the 100,000-record scale, one historical query improved from 1,111.29 ms to 209.13 ms (81.2% reduction with indexes and planner settings). Includes a FastAPI and Docker demo for exploring the schema and query plans.
+Lima, Peru · Open to internship opportunities
 
-Data model · Benchmark
-FractalDB — Database Internals & Information Retrieval
-Collaborative database engine with a SQL parser, disk-based storage, B+ Tree, ISAM, R-Tree and extendible hashing. My contribution includes integrating audio retrieval using MFCC feature extraction, inverted indexes and KNN with cosine similarity into the engine and FastAPI interface.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/juan-rodolfo-inca-acu%C3%B1a-634376356) [![Email](https://img.shields.io/badge/Email-334155?style=flat-square&logo=maildotru&logoColor=white)](mailto:juan.inca@utec.edu.pe)
 
-Audio integration commit
-BQVR — Interactive Software & Virtual Reality
-Basketball simulator for active breaks on Meta Quest, built in C# with Unity and Meta XR. Implements physics-based interactions, collision handling, haptic feedback, round-state management and multiplayer score synchronization through Unity Netcode.
+## About
 
-Installation and APK
-Technical Skills
-Domain	Technologies and concepts
-Languages	Python, SQL, C++, C#, JavaScript, TypeScript
-Software & backend	Object-oriented programming, layered architecture, REST APIs, FastAPI, Node.js, React, HTML/CSS
-Database systems	PostgreSQL, SQLite, DynamoDB, Elasticsearch; ER modeling, normalization, transactions, indexing, query optimization
-AWS cloud	Lambda, API Gateway, EC2, VPC, ALB, S3, DynamoDB Streams, CloudFormation, Serverless Framework
-Engineering tools	Docker, Git, GitHub Actions, Linux, pytest, pgAdmin
-Interactive systems	Unity, Meta XR SDK, Unity Netcode
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL">
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square" alt="AWS">
-  <img src="https://img.shields.io/badge/DynamoDB-4053D6?style=flat-square&logo=amazondynamodb&logoColor=white" alt="DynamoDB">
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI">
-  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js">
-  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React">
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker">
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git">
-</p>Currently Exploring
-- Database administration, query performance and storage engines.
-- Cloud solution architecture, reliability and event-driven systems.
-- Backend design, automated testing and maintainable software.
-Education
-Universidad de Ingeniería y Tecnología (UTEC) — Computer Science, 2023–2027 (expected)
-Contact
-LinkedIn · Email · Lima, Peru
+I'm a Computer Science student at Universidad de Ingeniería y Tecnología (UTEC). I build software that solves practical problems, with a focus on backend services, relational databases and AWS infrastructure. My projects combine modular architecture, data integrity, query performance, full-stack development and automated testing.
+
+## Featured projects
+
+### [Cloud Learning AWS](https://github.com/DarkNight7593/cloud-learning-aws) — Cloud architecture & full-stack development
+
+Multi-tenant course enrollment platform with student, instructor and administrator portals.
+
+- Five REST APIs and 32 Lambda functions (29 HTTP handlers and three event consumers) in Python and Node.js.
+- EC2 web instances across two availability zones behind an Application Load Balancer; seven CloudFormation stacks defined with Serverless Framework.
+- Six DynamoDB tables, four global secondary indexes, transactional enrollments and event-driven synchronization with Elasticsearch and S3.
+
+`AWS` `Python` `Node.js` `React` `TypeScript` `Docker`
+
+[Architecture & deployment](https://github.com/DarkNight7593/cloud-learning-aws#arquitectura-en-aws) · [Data model](https://github.com/DarkNight7593/cloud-learning-aws/blob/main/docs/database.md) · [CI](https://github.com/DarkNight7593/cloud-learning-aws/actions)
+
+<details>
+<summary>Application preview</summary>
+
+![Student portal](https://raw.githubusercontent.com/DarkNight7593/cloud-learning-aws/main/docs/images/estudiante.png)
+
+</details>
+
+### [ParkingPro](https://github.com/DarkNight7593/Proyecto-Parking) — Applied software engineering
+
+Desktop application for vehicle check-in, billing, tickets and income reporting. Layered architecture separates business rules, use cases, persistence and UI. Atomic transactions and unique SQLite indexes prevent duplicate active sessions; concurrency tests and automated Excel reports support reliable operation.
+
+`Python` `SQLite` `CustomTkinter` `openpyxl` `pytest`
+
+[Architecture & testing](https://github.com/DarkNight7593/Proyecto-Parking/blob/main/docs/desarrollo.md)
+
+<details>
+<summary>Application preview</summary>
+
+![Parking operations](https://raw.githubusercontent.com/DarkNight7593/Proyecto-Parking/main/docs/operacion.png)
+
+</details>
+
+### [Streaming SQL Lab](https://github.com/DarkNight7593/streaming-sql-lab) — Relational databases & query optimization
+
+Collaborative academic project with a 19-table PostgreSQL model, referential integrity, SQL joins, views and PL/pgSQL triggers. Evaluated B-tree and hash indexes with EXPLAIN ANALYZE on up to one million synthetic records. At 100,000 records, one historical query decreased from 1,111.29 ms to 209.13 ms (81.2%) using indexes and planner settings. Includes an interactive SQL demo.
+
+`PostgreSQL` `SQL` `PL/pgSQL` `FastAPI` `Docker`
+
+[Data model](https://github.com/DarkNight7593/streaming-sql-lab/blob/main/docs/data-model.md) · [Benchmark](https://github.com/DarkNight7593/streaming-sql-lab/tree/main/benchmark) · [Original academic report](https://github.com/DarkNight7593/streaming-sql-lab/blob/main/docs/informe-academico-2024.pdf)
+
+### [FractalDB](https://github.com/j4guil4r/FractalDB) — Database internals & information retrieval
+
+Collaborative database engine with a SQL parser, disk-based storage, B+ trees, ISAM, R-trees and extendible hashing. My contribution included integrating audio retrieval using MFCC features, inverted indexes and KNN with cosine similarity into the engine and FastAPI interface.
+
+`Python` `SQL` `FastAPI` `MFCC` `KNN`
+
+[Audio integration contribution](https://github.com/j4guil4r/FractalDB/commit/7a6a2cccff7d80da52bad7a01c87889e55fe23e0)
+
+### [BQVR](https://github.com/DarkNight7593/Proyecto_ihc-main) — Interactive software & virtual reality
+
+Basketball simulator for active breaks on Meta Quest. C# controllers handle physics, collisions, haptic feedback, round states and multiplayer score synchronization using Unity Netcode.
+
+`C#` `Unity` `Meta XR SDK` `Unity Netcode`
+
+[Installation & APK](https://github.com/DarkNight7593/Proyecto_ihc-main#readme)
+
+## Technical skills
+
+| Area | Technologies and concepts |
+| --- | --- |
+| Languages | Python, SQL, C++, C#, JavaScript, TypeScript |
+| Software engineering | Object-oriented programming, layered architecture, REST APIs, automated testing |
+| Backend & frontend | FastAPI, Node.js, React, HTML/CSS, CustomTkinter |
+| Database systems | PostgreSQL, SQLite, DynamoDB, Elasticsearch; ER and relational modeling, normalization, transactions, indexing, query plans |
+| AWS & infrastructure | Lambda, API Gateway, EC2, VPC, ALB, S3, DynamoDB Streams, CloudFormation, Serverless Framework |
+| Development tools | Docker, Git, GitHub Actions, Linux, pytest, pgAdmin |
+
+## Currently learning
+
+Database administration and performance tuning, cloud reliability and solution architecture, and backend system design.
+
+## Education
+
+**Universidad de Ingeniería y Tecnología (UTEC)** — Computer Science, 2023–2027 (expected)
