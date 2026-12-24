@@ -2,9 +2,11 @@
 
 **Computer Science at UTEC** · Lima, Peru · Expected graduation in 2027
 
-I build backend services in Python and Node.js. I like figuring out why a SQL query is slow and how to keep data consistent when two requests arrive at once.
+## About me
 
-I worked with a team to build an online store for a mining equipment supplier. I also maintained the inventory database and built chatbots to answer customers’ questions about products and services.
+I focus on backend development with Python and Node.js. I’ve built serverless APIs for course enrollment in [Cloud Learning AWS](https://github.com/DarkNight7593/cloud-learning-aws) and automated parking fee calculations and daily reports in [ParkingPro](https://github.com/DarkNight7593/Proyecto-Parking).
+
+I’m especially interested in how databases work under the hood. In [Streaming SQL Lab](https://github.com/DarkNight7593/streaming-sql-lab), I measured how indexes affect PostgreSQL query performance. For [FractalDB](https://github.com/j4guil4r/FractalDB), I added audio similarity search to a database engine I built with my teammates.
 
 **Open to software engineering internships** · [LinkedIn](https://www.linkedin.com/in/juan-rodolfo-inca-acu%C3%B1a-634376356) · [Email](mailto:juan.inca@utec.edu.pe)
 
